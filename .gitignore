@@ -35,3 +35,4 @@ data/raw/
 # Temporary files
 *.log
 *.tmp
+projects/ml-studio-3d/data/house_prices.csv
