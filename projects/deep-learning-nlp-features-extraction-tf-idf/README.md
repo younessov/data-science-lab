@@ -91,6 +91,18 @@ The project includes visualizations illustrating:
 
 The generated figures are available in `results/figures/`.
 
+### TF-IDF matrix
+
+![TF-IDF Heatmap](results/figures/fig_heatmap.png)
+
+### IDF values
+
+![IDF visualization](results/figures/fig_idf.png)
+
+### Similarity scores
+
+![Similarity scores](results/figures/fig_scores.png)
+
 ## Presentation
 
 The accompanying presentation explains the theoretical foundations of text feature extraction, the TF-IDF weighting mechanism, its applications and limitations, and its implementation with Scikit-learn.
