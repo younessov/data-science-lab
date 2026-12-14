@@ -26,7 +26,7 @@ The project also demonstrates how TF-IDF vectors can be used for document simila
 ## Project Structure
 
 ```text
-deep-learning-nlp-features-extraction-tf-idf/
+tf-idf-text-representation/
 ├── src/
 │   ├── tfidf_vectorization.py
 │   └── similarity_search.py
@@ -55,7 +55,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/younessov/data-science-lab.git
-cd data-science-lab/projects/deep-learning-nlp-features-extraction-tf-idf
+cd data-science-lab/projects/tf-idf-text-representation
 ```
 
 Install the dependencies:
